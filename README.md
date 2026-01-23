@@ -1,44 +1,54 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Getting Started with React Scheduler Component using MERN stack (MongoDB, Express, React, Node)
 
-## Available Scripts
+## Description
 
-In the project directory, you can run:
+This repository showcases a full‑stack sample application that demonstrates how to integrate the Syncfusion React Scheduler component into a React application with a Node.js and MongoDB backend.<br />
+The backend provides REST API endpoints for managing calendar events, which are stored in MongoDB. The React frontend delivers a responsive scheduling interface, enabling users to create, update, view, and delete events seamlessly using Syncfusion’s Scheduler component.
 
-### `npm start`
+## Prerequisites
+- Use Node Version >= 20.19.0 (for better performance with MongoDB driver 7.0)
+- Use Latest MongoDB Software.
+- Make sure there is nothing running on the ports 5000, 3000.
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Setup
+- Clone the repository to your local machine.
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
+### Backend Setup
 
-### `npm test`
+#### <u> MongoDB </u>
 
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Create a Database named `mydb` in the default connection `localhost:27017` in MongoDB Compass.
+2. Create a Collection named `ScheduleData` in the above created database.
+3. Make sure this connection is in connected state in MongoDB Compass.
 
-### `npm run build`
+### Frontend Setup
+1. In a new terminal, navigate to the project folder:
+2. Install application dependencies:
+    ```bash
+    npm install
+    ```
 
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Running the Application
+1. Start the backend server:
+    ```bash
+    npm run server (runs the server.js file)
+    ```
+2. Backend server started running on `http://localhost:5000`
+3. Open another terminal from the same path, start the frontend:
+    ```bash
+    npm start
+    ```
+4. Access the application by navigating to [http://localhost:3000](http://localhost:3000) in your web browser to view the output.
 
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
+## Output Preview
+**Syncfusion React Scheduler**
+![FrontEnd React](./SampleOutputs/FrontEnd-React.png)
+*Image illustrating the Syncfusion React Scheduler* 
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Troubleshooting
+- **404 PageNotFound**: Ensure the backend server running on `localhost:5000`.
+- **CORS errors**: Ensure the frontend running on `localhost:3000`.
 
 ## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+To learn more about integrating Syncfusion React Scheduler [Syncfusion Documentation](https://ej2.syncfusion.com/react/documentation/schedule/getting-started).
